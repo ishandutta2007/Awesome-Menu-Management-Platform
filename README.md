@@ -51,6 +51,7 @@ The table below summarizes commercial restaurant menu management, ordering platf
 | **[MustHaveMenus](https://www.musthavemenus.com/)** 🎨 | **<$10.0 Million** Annual Revenue | Starts at **$49/month** (Pro Plan) | **7-day free trial** (access to menu templates & QR publishing editor) | Specialized menu graphic design, printable menu layout tool, and digital QR menu board publisher. |
 | **[Menubly](https://www.menubly.com/)** 📲 | **<$5.0 Million** Annual Revenue | Starts at **$7.99/month** (billed annually) | **Free Forever Plan** (1 menu, up to 25 items); **30-day Pro trial** | Lightweight digital menu builder & QR-code generator for simple, responsive mobile restaurant menus. |
 | **[GloriaFood](https://www.gloriafood.com/)** 🍕 *(Acquired by Oracle)* | **Acquired by Oracle** *(Shutting down April 2027)* | Core feature free; Paid add-ons from **$9/month** | **Free Forever Plan** (unlimited free orders; signups closed for shutdown) | Pioneer free online ordering engine & digital menu widget for independent restaurant websites. |
+| **[Machbaro](https://machbaro.com/en)** 📱 | **Independent** (sole proprietor, Ukraine) | Starts at **$9.90/month** (Standard, promotional price; regular **$19.90/month**) | **30-day free trial** (all Pro features, no credit card required); no permanent free tier | Digital QR menu with photos and allergens, QR ordering at the table, and commission-free pickup and delivery ordering for restaurants, cafés and bars; available in German, English, Polish and Ukrainian. |
 
 ---
 
